@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Литера — чтение книг")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f19c5ba6e1670c055125ea1e65e6e362a8580c3c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Литера")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Litera")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
