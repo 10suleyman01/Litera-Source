@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DebugType>none</DebugType>
+    <AssemblyName>Litera</AssemblyName>
+    <Product>Литера</Product>
+    <Description>Литера — чтение книг</Description>
+    <ApplicationIcon>Litera.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>Litera.App</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Litera.ico" />
+    <Reference Include="MuPDFCore"><HintPath>lib/MuPDFCore.dll</HintPath></Reference>
+    <Reference Include="OfficeIMO.DjVu"><HintPath>lib/OfficeIMO.DjVu.dll</HintPath></Reference>
+    <Reference Include="OfficeIMO.Core"><HintPath>lib/OfficeIMO.Core.dll</HintPath></Reference>
+    <Content Include="lib/MuPDFWrapper.dll" Link="MuPDFWrapper.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

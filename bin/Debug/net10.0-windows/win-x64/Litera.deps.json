@@ -1,0 +1,68 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/win-x64": {
+      "Litera/1.0.0": {
+        "dependencies": {
+          "MuPDFCore": "2.0.1.0",
+          "OfficeIMO.Core": "3.6.2.0",
+          "OfficeIMO.DjVu": "3.6.2.0"
+        },
+        "runtime": {
+          "Litera.dll": {}
+        }
+      },
+      "MuPDFCore/2.0.1.0": {
+        "runtime": {
+          "MuPDFCore.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0"
+          }
+        }
+      },
+      "OfficeIMO.Core/3.6.2.0": {
+        "runtime": {
+          "OfficeIMO.Core.dll": {
+            "assemblyVersion": "3.6.2.0",
+            "fileVersion": "3.6.2.0"
+          }
+        }
+      },
+      "OfficeIMO.DjVu/3.6.2.0": {
+        "runtime": {
+          "OfficeIMO.DjVu.dll": {
+            "assemblyVersion": "3.6.2.0",
+            "fileVersion": "3.6.2.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Litera/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MuPDFCore/2.0.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OfficeIMO.Core/3.6.2.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OfficeIMO.DjVu/3.6.2.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

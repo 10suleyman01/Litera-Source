@@ -1,0 +1,48 @@
+<Viewbox x:Class="Litera.BooksArt" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" IsHitTestVisible="False">
+    <Canvas Width="380" Height="218">
+        <Ellipse Width="206" Height="206" Canvas.Left="87" Canvas.Top="3" Fill="{DynamicResource Mist}" />
+        <Ellipse Canvas.Left="170" Canvas.Top="192" Width="186" Height="11" Fill="#1528594B" />
+        <Ellipse Canvas.Left="32" Canvas.Top="192" Width="230" Height="13" Fill="#1528594B" />
+        <Ellipse Width="63" Height="63" Canvas.Left="204" Canvas.Top="18" Fill="#F3BD70" />
+        <Path Fill="#FFF1C7" Data="M213,72 Q229,69 241,70 L258,72 Q236,89 213,72" />
+        <Path Stroke="#52917E" StrokeThickness="2.4" StrokeStartLineCap="Round"
+              Data="M111,177 Q82,147 59,86 M87,145 Q67,128 39,122 M71,116 Q80,91 77,77 M94,146 Q94,125 110,104" />
+        <Path Fill="#71A28C"
+              Data="M64,97 Q40,92 44,62 Q61,66 64,97 M73,111 Q61,84 80,64 Q92,84 73,111 M73,134 Q39,139 25,116 Q50,112 73,134 M96,132 Q92,109 114,97 Q120,121 96,132" />
+        <Path Fill="#2D7162"
+              Data="M92,155 Q61,162 47,146 Q70,138 92,155 M68,111 Q47,111 37,93 Q54,93 68,111 M80,128 Q74,109 95,95 Q101,112 80,128" />
+        <Path Stroke="#478678" StrokeThickness="2"
+              Data="M277,176 Q314,148 326,89 M303,144 Q314,128 346,121 M313,128 Q310,110 304,99" />
+        <Path Fill="#487F6E"
+              Data="M317,115 Q312,80 340,65 Q346,91 317,115 M320,129 Q328,101 359,105 Q351,126 320,129 M311,118 Q289,111 289,79 Q309,85 311,118 M308,145 Q330,129 352,137 Q334,154 308,145" />
+        <Path Fill="#8BAB86"
+              Data="M301,146 Q277,131 281,110 Q301,114 301,146 M284,166 Q310,150 330,160 Q310,178 284,166" />
+        <Path Stroke="#D5A153" StrokeThickness="1.5" StrokeStartLineCap="Round"
+              Data="M108,18 V34 M100,26 H116 M300,47 V57 M295,52 H305 M19,157 V169 M13,163 H25" />
+        <Path Fill="#D69D44"
+              Data="M142,43 L145,51 152,54 145,57 142,65 139,57 132,54 139,51 Z M272,90 L275,96 281,99 275,102 272,108 269,102 263,99 269,96 Z" />
+        <Ellipse Canvas.Left="73" Canvas.Top="28" Width="5" Height="5" Fill="#D78958" />
+        <Ellipse Canvas.Left="315" Canvas.Top="60" Width="5" Height="5" Fill="#CE9155" />
+        <Ellipse Canvas.Left="341" Canvas.Top="161" Width="6" Height="6" Fill="#E8B972" />
+        <Path Fill="#194D46"
+              Data="M101,152 L296,152 Q301,152 301,157 L301,160 296,162 296,188 302,190 302,197 100,197 C70,197 70,152 101,152" />
+        <Path Fill="#2C6B5B" Data="M103,158 H176 V191 H103 C81,191 81,158 103,158" />
+        <Path Stroke="#EFBB66" StrokeThickness="2" Data="M113,158 V191 M119,158 V191 M160,158 V191 M166,158 V191" />
+        <Path Fill="#FFF5DB" Data="M193,158 H297 Q290,174 297,191 H193 C171,191 171,158 193,158" />
+        <Path Stroke="#E2C79B" StrokeThickness="1.5" Data="M191,164 H293 M182,170 H277 M184,180 H292 M189,186 H294" />
+        <Path Fill="#D78348" Data="M80,113 H265 C296,113 296,154 265,154 H79 V147 H85 V120 H80 Z" />
+        <Path Fill="#F1AD62" Data="M176,119 H262 C284,119 284,148 262,148 H176 Z" />
+        <Path Fill="#FFF3D6" Data="M81,119 H184 C206,119 206,148 184,148 H81 Q87,134 81,119" />
+        <Path Stroke="#E3BF85" StrokeThickness="1.4" Data="M84,125 H186 M85,130 H164 M111,137 H195 M84,142 H188" />
+        <Path Fill="#FBDB93" Data="M235,123 239,130 248,134 239,137 235,144 231,137 222,134 231,130Z" />
+        <Path Fill="#B94E36" Data="M119,128 H142 Q137,130 137,139 V171 L125,162 114,171 V139 Q114,130 119,128" />
+        <Path Fill="#E56844" Data="M120,128 H141 Q136,132 136,139 V166 L126,159 118,165 V140 Q118,130 120,128" />
+        <Path Fill="#165449" Data="M119,74 H276 Q279,74 279,77 V81 H275 V108 H280 V114 H119 C91,114 91,74 119,74" />
+        <Path Fill="#398273" Data="M120,80 H188 V108 H120 C100,108 100,80 120,80" />
+        <Path Stroke="#F9D48D" StrokeThickness="2" Data="M126,80 V108 M132,80 V108 M173,80 V108" />
+        <Path Fill="#FFFAE3" Data="M202,80 H276 Q270,94 276,108 H202 C184,108 184,80 202,80" />
+        <Path Stroke="#D9C093" StrokeThickness="1.3" Data="M196,86 H273 M194,92 H245 M195,100 H273 M260,92 H272" />
+        <Path Fill="#FFE0A6" Data="M152,86 155,92 160,94 155,96 152,102 150,96 144,94 150,92Z" />
+    </Canvas>
+</Viewbox>
